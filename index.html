@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deny Alamsyah - Web Designer & Businessman</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="language-switcher">
+            <button data-lang-switch="en">EN</button>
+            <button data-lang-switch="id">ID</button>
+        </div>
+        <div class="theme-switcher">
+            <button id="theme-toggle">Toggle Theme</button>
+        </div>
+    </nav>
+    <header class="hero">
+        <div class="hero-text">
+            <h1 class="animate">Deny Alamsyah</h1>
+            <p class="animate" data-lang="tagline">Web desain & bussineman</p>
+            <div class="cta-buttons animate">
+                <a href="#projects" class="cta-button" data-lang="latest_projects_cta">Lihat Proyek Terbaru</a>
+                <a href="#contact" class="cta-button" data-lang="contact_me_cta">Hubungi Saya</a>
+            </div>
+        </div>
+        <div class="hero-animation">
+            <!-- Animation will be added here -->
+        </div>
+    </header>
+    <section id="about" class="about-me animate">
+        <h2 data-lang="about_me_title">About Me</h2>
+        <div class="about-me-container">
+            <div class="profile-picture">
+                <img src="profile.jpg" alt="Deny Alamsyah">
+            </div>
+            <div class="profile">
+                <h3 data-lang="profile_title">Profil Singkat</h3>
+                <p data-lang="profile_text">Haloo Mahasiswa Teknik Informatika dari universitas Budi Luhur, saya adalah individu yang memiliki tekad atau ambisi untuk menjadi seseorang yang mempunyai kualitas diri, saya sangat suka bersosialisasi bekerja bersama tim , saya mempunyai percaya diri yang cukup baik untuk dapat mengembangkan kemampuan diri saya, saya dapat mengerjakan sesuatu hal dengan semampu saya.</p>
+            </div>
+            <div class="education">
+                <h3 data-lang="education_title">PENDIDIKAN</h3>
+                <p><strong data-lang="education_university">Universitas Budi luhur</strong> | 2019-2025</p>
+                <p data-lang="education_gpa">IPK: 3.05 / 4.0</p>
+            </div>
+            <div class="experience">
+                <h3 data-lang="experience_title">PENGALAMAN KERJA</h3>
+                <p><strong data-lang="experience_company">BADAN NARKOTIKA NASIONAL</strong> | November 2024-Desember 2024</p>
+                <p data-lang="experience_role">Humas</p>
+                <ul>
+                    <li data-lang="experience_task_1">Pengambangan website</li>
+                    <li data-lang="experience_task_2">Berperan penting dalam pengembangan sistem manajemen konten (CMS) kustom yang mengurangi waktu pembaruan konten</li>
+                    <li data-lang="experience_task_3">Membuat poster kegiatan</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section id="projects" class="projects animate">
+        <h2 data-lang="projects_title">Proyek Terbaru</h2>
+        <div class="projects-container">
+            <div class="project-card">
+                <img src="https://via.placeholder.com/300" alt="Project Thumbnail">
+                <h3 data-lang="project_title_placeholder">Judul Proyek</h3>
+                <p><strong data-lang="project_role_placeholder">Peran:</strong> Web Designer</p>
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+                <a href="#" class="cta-button" data-lang="project_cta">Lihat Proyek</a>
+            </div>
+            <!-- More project cards can be added here -->
+        </div>
+    </section>
+    <section id="contact" class="contact animate">
+        <h2 data-lang="contact_title">Hubungi Saya</h2>
+        <div class="contact-container">
+            <div class="contact-form">
+                <form action="#">
+                    <input type="text" name="name" placeholder="Nama" data-lang-placeholder="contact_name_placeholder" required>
+                    <input type="email" name="email" placeholder="Email" data-lang-placeholder="contact_email_placeholder" required>
+                    <textarea name="message" placeholder="Pesan" data-lang-placeholder="contact_message_placeholder" required></textarea>
+                    <button type="submit" class="cta-button" data-lang="contact_send_cta">Kirim Pesan</button>
+                </form>
+            </div>
+            <div class="social-media">
+                <a href="https://wa.me/6285161964756" target="_blank">
+                    <img src="https://via.placeholder.com/50" alt="WhatsApp">
+                </a>
+                <a href="https://www.instagram.com/marullimuhammad?igsh=MXVnNXAxbjl6b255ZA==" target="_blank">
+                    <img src="https://via.placeholder.com/50" alt="Instagram">
+                </a>
+                <a href="mailto:dennyalamsyah80@gmail.com">
+                    <img src="https://via.placeholder.com/50" alt="Gmail">
+                </a>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
